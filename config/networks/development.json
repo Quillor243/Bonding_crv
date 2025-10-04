@@ -1,0 +1,28 @@
+{
+  "name": "Development",
+  "chainId": 1337,
+  "rpcUrl": "http://localhost:8545",
+  "explorerUrl": null,
+  "faucetUrl": null,
+  "gasPrice": "20000000000",
+  "gasLimit": "8000000",
+  "confirmations": 1,
+  "timeout": 300000,
+  "contracts": {
+    "LinearBondingCurve": {
+      "address": null,
+      "deployedAt": null
+    },
+    "Treasury": {
+      "address": null,
+      "deployedAt": null
+    }
+  },
+  "tokens": {
+    "native": {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "decimals": 18
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Ethereum Mainnet",
+  "chainId": 1,
+  "rpcUrl": "https://mainnet.infura.io/v3/YOUR_PROJECT_ID",
+  "explorerUrl": "https://etherscan.io",
+  "faucetUrl": null,
+  "gasPrice": "30000000000",
+  "gasLimit": "8000000",
+  "confirmations": 12,
+  "timeout": 600000,
+  "contracts": {
+    "LinearBondingCurve": {
+      "address": null,
+      "deployedAt": null
+    },
+    "Treasury": {
+      "address": null,
+      "deployedAt": null
+    }
+  },
+  "tokens": {
+    "native": {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "decimals": 18
+    }
+  }
+}

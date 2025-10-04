@@ -1,0 +1,28 @@
+{
+  "name": "Sepolia Testnet",
+  "chainId": 11155111,
+  "rpcUrl": "https://sepolia.infura.io/v3/YOUR_PROJECT_ID",
+  "explorerUrl": "https://sepolia.etherscan.io",
+  "faucetUrl": "https://sepoliafaucet.com",
+  "gasPrice": "20000000000",
+  "gasLimit": "8000000",
+  "confirmations": 3,
+  "timeout": 300000,
+  "contracts": {
+    "LinearBondingCurve": {
+      "address": null,
+      "deployedAt": null
+    },
+    "Treasury": {
+      "address": null,
+      "deployedAt": null
+    }
+  },
+  "tokens": {
+    "native": {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "decimals": 18
+    }
+  }
+}

@@ -1,0 +1,61 @@
+# Core dependencies
+web3==6.11.4
+eth-account==0.9.0
+eth-utils==2.3.0
+
+# Development dependencies
+hardhat==2.19.4
+@nomicfoundation/hardhat-toolbox==4.0.0
+@openzeppelin/contracts==4.9.5
+@openzeppelin/hardhat-upgrades==1.28.0
+
+# Testing
+mocha==10.2.0
+chai==4.3.7
+@nomicfoundation/hardhat-chai-matchers==2.0.2
+ethereum-waffle==4.0.10
+
+# TypeScript support
+typescript==5.2.2
+@types/node==20.8.7
+@types/chai==4.3.8
+@types/mocha==10.0.4
+
+# Backend dependencies
+express==4.18.2
+cors==2.8.5
+dotenv==16.3.1
+mongoose==7.5.0
+jsonwebtoken==9.0.2
+bcryptjs==2.4.3
+
+# Frontend dependencies
+react==18.2.0
+react-dom==18.2.0
+@types/react==18.2.25
+@types/react-dom==18.2.11
+web3-react==8.2.4
+ethers==6.7.1
+@mui/material==5.14.5
+@emotion/react==11.11.1
+@emotion/styled==11.11.0
+
+# Utilities
+lodash==4.17.21
+moment==2.29.4
+axios==1.5.0
+ws==8.14.2
+
+# Development tools
+eslint==8.50.0
+prettier==3.0.3
+husky==8.0.3
+lint-staged==14.0.1
+
+# Documentation
+jsdoc==4.0.2
+typedoc==0.25.2
+
+# Security
+helmet==7.0.0
+express-rate-limit==6.10.0
